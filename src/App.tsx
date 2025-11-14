@@ -33,17 +33,13 @@ import Dashboard from "./Dashboard";
 export default function App() {
   return (
     <BrowserRouter>
-      <Routes>
-        {/* ✅ Layout chung cho toàn bộ hệ thống */}
-        <Route path="/" element={<Layout />}>
-          {/* Trang chính (cho người dùng vãng lai) */}
+      <Routes>        <Route path="/" element={<Layout />}>
           <Route index element={<ListProducts_SP />} />
           <Route path="trang1" element={<Trang1 />} />
           <Route path="trang2" element={<Trang2 />} />
           <Route path="sanpham/:id" element={<Chitietsanpham />} />
           <Route path="/admin/edit/:id" element={<EditProduct />} />
 
-          {/* ✅ Trang Dashboard dành cho admin */}
           <Route
             path="admin/dashboard"
             element={
@@ -53,11 +49,11 @@ export default function App() {
             }
           />
 
-          {/* ✅ Trang đăng nhập */}
+
           <Route path="login" element={<LoginPage />} />
           <Route path="logout" element={<LogoutPage />} />
 
-          {/* ✅ Trang quản trị sản phẩm */}
+
           <Route
             path="admin/products"
             element={
