@@ -26,7 +26,7 @@ import ProtectedRoute from "./ProtectedRoute";
 import ListProducts_SP_Admin from "./ListProducts_SP_Admin";
 //@ts-ignore
 import EditProduct from "./EditProduct";
-// ✅ Thêm Dashboard
+
 // @ts-ignore
 import Dashboard from "./Dashboard";
 
@@ -34,11 +34,13 @@ export default function App() {
   return (
     <BrowserRouter>
       <Routes>        <Route path="/" element={<Layout />}>
+
           <Route index element={<ListProducts_SP />} />
           <Route path="trang1" element={<Trang1 />} />
           <Route path="trang2" element={<Trang2 />} />
           <Route path="sanpham/:id" element={<Chitietsanpham />} />
           <Route path="/admin/edit/:id" element={<EditProduct />} />
+
 
           <Route
             path="admin/dashboard"
